@@ -6,4 +6,4 @@
 - [ ] Site acessível via `https://`.  
 - [ ] Sem avisos de "Site não seguro" no navegador.  
 
-**Prioridade:** MUST  
+**Prioridade:** Alta  
