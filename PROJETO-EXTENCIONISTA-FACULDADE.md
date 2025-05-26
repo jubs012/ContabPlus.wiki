@@ -24,3 +24,18 @@ Há a necessidade de manter clara a separação entre as tabelas de pacientes, p
 
 ***
 [![](https://mermaid.ink/img/pako:eNqNUk1vwjAM_SuRzwVBaWnpDUEnIcZAaCdUCWWJKZHapkpTtFH635fyLcE0crBi-z0_O3EFTHKEAFCNBY0VTaOMmLMYjibhx2dIDodWS1ZksZyPwvFkZmLz9TIcvk9Ww_GcBCQChTQRexrBmXmHfIGdo9KYMbzSL8LVyW-OyDTGqIjgZDG9hQutRBaTTKb4EGT55hSrn3T1cmmOBVOCUXnLcGQipQnZ0USqPyXuhvxfjFONjaEP-vKrQLWjTGLxWCWnTKC5r025t-mTvJIMuUgNRt5jarAgVoJDoFWJFqSoUtq4cGw1Ar1F86LQ_A7HDS0T3XxOQ8tptpIyvTCVLOMtBBuaFMYr82aQ8xZdIZhxVCNZZhoC91gBggq-IbAdv-07vu_0bNfr2Y5twQ8EA6ftuAO_a_sd1xt0-93agv1RstP2XLvnGnzfGMezPQvMeFqq2WmDj4tc_wIRA9Wf?type=png)](https://mermaid.live/edit#pako:eNqNUk1vwjAM_SuRzwVBaWnpDUEnIcZAaCdUCWWJKZHapkpTtFH635fyLcE0crBi-z0_O3EFTHKEAFCNBY0VTaOMmLMYjibhx2dIDodWS1ZksZyPwvFkZmLz9TIcvk9Ww_GcBCQChTQRexrBmXmHfIGdo9KYMbzSL8LVyW-OyDTGqIjgZDG9hQutRBaTTKb4EGT55hSrn3T1cmmOBVOCUXnLcGQipQnZ0USqPyXuhvxfjFONjaEP-vKrQLWjTGLxWCWnTKC5r025t-mTvJIMuUgNRt5jarAgVoJDoFWJFqSoUtq4cGw1Ar1F86LQ_A7HDS0T3XxOQ8tptpIyvTCVLOMtBBuaFMYr82aQ8xZdIZhxVCNZZhoC91gBggq-IbAdv-07vu_0bNfr2Y5twQ8EA6ftuAO_a_sd1xt0-93agv1RstP2XLvnGnzfGMezPQvMeFqq2WmDj4tc_wIRA9Wf)
+
+
+***
+### Ações a serem Incluídas ou Melhoradas no Sistema
+✅ Implementar exibição de aviso quando o paciente já estiver cadastrado (sobre CPFs já cadastrados, prevenindo duplicidade), indicando a origem do cadastro (agenda ou direto).
+
+✅ Garantir que o paciente só seja exibido na tabela de tipagem após a realização efetiva do procedimento.
+
+✅ Assegurar que a busca de dados para procedimentos utilize uma tabela que relacione pacientes e procedimentos (**Procedimentos Realizados**), e não diretamente a tabela de tipagem.
+
+✅ Criar relatórios que permitam visualizar a história completa de procedimentos de cada paciente sem repetições desnecessárias.
+
+✅ **Criar um check-box de autorização para que o paciente declare estar ciente do uso e tratamento dos seus dados pessoais, conforme as diretrizes da LGPD.**
+
+
